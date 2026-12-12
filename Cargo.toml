@@ -75,7 +75,7 @@ features = [
 
 [target.'cfg(unix)'.dependencies]
 libgssapi = { version = "0.11", optional = true, default-features = false }
-sspi = { version = "0.23", optional = true }
+sspi = { version = "0.24", optional = true }
 libc = "0.2"
 
 [dependencies.async-native-tls]
