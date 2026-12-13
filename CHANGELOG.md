@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- feat: `AuthMethod::SspiToken` logs in with an integrated-security token the
+  caller obtained itself, such as a Kerberos AP-REQ for the server's SPN, on any
+  platform and without a feature.
 - feat: Windows authentication on Windows (`winauth`) uses SSPI's `Negotiate`
   package instead of `NTLM`, for both `AuthMethod::Integrated` and
   `AuthMethod::Windows`: Kerberos when the server's SPN (`MSSQLSvc/host:port`)
